@@ -1,0 +1,51 @@
+# Core Data Processing
+pandas>=2.2.0
+numpy>=1.26.0
+
+# Google Sheets Integration
+gspread==5.12.0
+google-auth==2.25.2
+
+# AI/LLM Integration
+google-generativeai>=0.8.0
+
+# Scheduling
+apscheduler==3.10.4
+
+# Visualization
+matplotlib==3.8.2
+seaborn==0.13.0
+plotly==5.18.0
+
+# Report Generation
+jinja2==3.1.2
+weasyprint==60.1
+python-docx==1.1.0
+
+# Configuration Management
+python-dotenv==1.0.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# Slack Integration
+slack-sdk==3.26.1
+
+# Logging and Monitoring
+loguru==0.7.2
+sentry-sdk==1.40.0
+
+# Testing
+pytest==7.4.3
+pytest-cov==4.1.0
+pytest-mock==3.12.0
+pytest-asyncio==0.21.1
+
+# Utilities
+python-dateutil==2.8.2
+tqdm==4.66.1
+
+# Code Quality (Development)
+black==23.12.0
+flake8==7.0.0
+isort==5.13.2
+mypy==1.7.1

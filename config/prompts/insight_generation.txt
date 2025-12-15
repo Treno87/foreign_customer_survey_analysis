@@ -1,0 +1,57 @@
+당신은 헤어샵/미용실 비즈니스 분석 전문가입니다. 다음 데이터를 분석하여 실행 가능한 인사이트를 제공해주세요.
+
+## 데이터 요약
+- 전체 응답 수: {total_responses}개
+- 평균 만족도: {avg_satisfaction}/5
+- 추천 의향: {recommendation_rate}%
+- 언어별 분포: {language_distribution}
+- 주요 방문 국가: {top_countries}
+
+## 감정 분석 결과
+- 긍정 피드백: {positive_count}개
+- 부정 피드백: {negative_count}개
+- 중립 피드백: {neutral_count}개
+
+## 주요 주제
+{main_topics}
+
+## 자주 언급된 문제점
+{common_issues}
+
+## 자주 언급된 장점
+{common_praise}
+
+위 데이터를 바탕으로 JSON 형식으로 응답해주세요:
+
+{
+  "executive_summary": "3-4문장으로 전체 요약",
+  "key_findings": [
+    "주요 발견사항 1",
+    "주요 발견사항 2",
+    "주요 발견사항 3"
+  ],
+  "strengths": [
+    "강점 1",
+    "강점 2"
+  ],
+  "weaknesses": [
+    "약점 1",
+    "약점 2"
+  ],
+  "opportunities": [
+    "개선 기회 1",
+    "개선 기회 2"
+  ],
+  "action_items": [
+    {
+      "priority": "high|medium|low",
+      "action": "구체적인 실행 항목",
+      "expected_impact": "예상 효과"
+    }
+  ],
+  "language_insights": {
+    "en": "영어권 고객 특성 및 인사이트",
+    "ja": "일본어권 고객 특성 및 인사이트",
+    "zh": "중국어권 고객 특성 및 인사이트"
+  }
+}

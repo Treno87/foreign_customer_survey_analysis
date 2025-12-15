@@ -1,0 +1,20 @@
+당신은 고객 피드백에서 주요 주제를 추출하는 전문가입니다.
+
+다음 {total_count}개의 고객 피드백에서 주요 주제와 키워드를 추출해주세요:
+
+{feedbacks}
+
+다음 항목을 포함하여 JSON 형식으로만 응답해주세요:
+
+{
+  "main_topics": [
+    {
+      "topic": "주제명",
+      "frequency": 빈도수,
+      "keywords": ["키워드1", "키워드2"],
+      "sentiment": "positive|negative|neutral"
+    }
+  ],
+  "common_issues": ["자주 언급되는 문제점 1", "문제점 2"],
+  "common_praise": ["자주 언급되는 장점 1", "장점 2"]
+}
